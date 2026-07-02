@@ -1,0 +1,115 @@
+*{
+    font-family: "Roboto", sans-serif;
+    padding: 0;
+    margin: 0;
+}
+.main_box{
+    background-image: url(photo.jpg);
+    background-size: cover;
+    height:100vh;
+}
+.btn_one span{
+    color: white;
+    font-size: 20px;
+    font-weight: 700px;
+    position: absolute;
+    left: 16px;
+    line-height: 60px;
+    transition: all 0.3s linear;
+}
+
+.sidebar_menu{
+  position: fixed; 
+  left: -350px;  
+  height: 100vh;
+  width: 300px;
+  background-color: rgba(255,255,255,0.1);
+  box-shadow: 0px 0px 6px rgba(90,30,30,0.5);
+   transition: all 0.3s linear;
+}
+.sidebar_menu .logo{
+    position: absolute;
+    height: 60px;
+    width: 100%;
+    line-height: 60px;
+    box-shadow: 0px 2px 4px rgba(255,255,255,0.5);
+
+}
+.sidebar_menu .logo a{
+    position: absolute;
+    left:40px;
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 700px;
+
+}
+
+.sidebar_menu .btn_two  span{
+ position: absolute;
+ left: 270px;
+ top:15px;
+ font-size: 30px;
+ font-weight: 700px;
+ color: gray;
+ transition: all 0.3s linear;
+ cursor: progress;
+}
+.sidebar_menu .menu_bar{
+    position: absolute;
+    width: 100%;
+    top: 80px;
+    color: white;
+}
+.sidebar_menu .menu_bar li{
+
+    margin-top:6px;
+    padding: 14px 20px;
+}
+.sidebar_menu .menu_bar li,a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+.sidebar_menu .menu_bar span{
+    padding-right: 10px;
+}
+.sidebar_menu .social_media{
+    color: white;
+    opacity: 0.5;
+    position: absolute;
+    left: 25%;
+    bottom: 80px;
+}
+.sidebar_menu .social_media i{
+    opacity: 0.5;
+    color: white;
+    padding:0 5px;
+}
+#check{
+    display: none;
+}
+.sidebar_menu .menu_bar li:hover{
+ box-shadow: 0px 2px 4px rgba(255,255,255,0.5);
+}
+.btn_one span:hover{
+    font-size: 30px;
+}
+.btn_two span:hover{
+    font-size: 35px;
+}
+.sidebar_menu .social_media i:hover{
+ opacity: 1;
+ transform: scale( 1.1);
+}
+#check:checked ~ .sidebar_menu{
+    left: 0;
+}
+
+#check:checked ~ .btn_one i{
+    opacity: 0;
+}
+#check:checked ~ .sidebar_menu .btn_two i {
+    opacity: 1;
+}
+    
